@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Stock Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js for a simple sparkline -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Navbar (like stocknear’s header) -->
+    <nav class="navbar">
+    <div class="logo">📈 MyStockApp</div>
+    <div class="search-container">
+        <input type="text" id="symbolInput" placeholder="Enter symbol (e.g. AAPL)" />
+        <button id="searchBtn">Search</button>
+    </div>
+    </nav>
+
+    <!-- Dashboard content -->
+    <main class="dashboard">
+    <!-- Quote card -->
+    <div id="quoteCard" class="card hidden">
+        <h2 id="symbolName">AAPL</h2>
+        <p id="price">--</p>
+        <p id="change">--</p>
+        <p id="volume">--</p>
+    </div>
+    <!-- Mini chart (line chart showing last 5 days) -->
+    <div class="chart-container">
+        <canvas id="miniChart" width="400" height="200"></canvas>
+    </div>
+    <!-- Placeholder for other data you can add later -->
+    </main>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
